@@ -1,0 +1,28 @@
+{
+  "name": "pdfmint",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "esbuild tests/all.ts --bundle --platform=node --format=esm --outfile=node_modules/.cache/pdfmint-tests.mjs --log-level=error && node node_modules/.cache/pdfmint-tests.mjs"
+  },
+  "dependencies": {
+    "@pdfsmaller/pdf-encrypt": "^1.2.0",
+    "next": "^16.4.2",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.3.289",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "esbuild": "^0.28.2",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
