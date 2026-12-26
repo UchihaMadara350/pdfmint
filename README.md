@@ -1,5 +1,7 @@
 # PDFMint — 28 Free PDF Tools Online (Merge, Split, Compress, Sign & Redact)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **Live:** https://pdfmint-tools.vercel.app
 
 A sister site to [ToolMint](https://toolmint-tools.vercel.app): 28 free PDF tools
@@ -55,3 +57,7 @@ Built by [Rishi Bapna](https://my-portfolio-nine-eta-65.vercel.app).
 ---
 
 ⭐ **Star this repo if it helped you** — it helps others find free, private, no-signup tools.
+
+## License
+
+MIT © 2026 Rishi Bapna — see [LICENSE](LICENSE).
