@@ -82,6 +82,11 @@ export default function SiteFooter() {
                 Privacy policy
               </Link>
             </li>
+            <li>
+              <a href="https://github.com/UchihaMadara350/pdfmint" target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-slate-600 transition hover:text-emerald-700">
+                ⭐ Star on GitHub
+              </a>
+            </li>
           </ul>
         </nav>
       </div>
