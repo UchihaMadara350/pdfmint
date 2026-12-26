@@ -1,4 +1,4 @@
-# PDFMint — Free PDF tools that run entirely in your browser
+# PDFMint — 28 Free PDF Tools Online (Merge, Split, Compress, Sign & Redact)
 
 **Live:** https://pdfmint-tools.vercel.app
 
@@ -41,3 +41,17 @@ getting visitors is the real work.
 - Next.js 16 + TypeScript + Tailwind v4, App Router, no `src/` dir.
 - `pdf-lib` does all PDF work in the browser — no server, no uploads, no storage.
 - Rename the brand by editing `lib/site.ts` only.
+
+## More free tools (Mint family)
+
+- [ToolMint](https://toolmint-tools.vercel.app) — [GitHub](https://github.com/UchihaMadara350/toolmint)
+- [PixelMint](https://pixelmint-tools.vercel.app) — [GitHub](https://github.com/UchihaMadara350/pixelmint)
+- [ClipMint](https://clipmint-tools.vercel.app) — [GitHub](https://github.com/UchihaMadara350/clipmint)
+
+## Author
+
+Built by [Rishi Bapna](https://my-portfolio-nine-eta-65.vercel.app).
+
+---
+
+⭐ **Star this repo if it helped you** — it helps others find free, private, no-signup tools.
